@@ -1,4 +1,4 @@
-const CACHE = 'blackout-box-breathing-v1';
+const CACHE = 'blackout-box-breathing-v2';
 const ASSETS = ['./', './index.html', './manifest.json', './icon.png'];
 
 self.addEventListener('install', (e) => {

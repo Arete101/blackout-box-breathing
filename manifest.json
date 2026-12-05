@@ -1,6 +1,6 @@
 {
-  "name": "Blackout — Box Breathing",
-  "short_name": "Blackout",
+  "name": "BlackOut Moovement — Box Breathing",
+  "short_name": "BlackOut",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
